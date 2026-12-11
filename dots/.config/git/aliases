@@ -3,3 +3,6 @@
   b = branch
   c = commit
   ch = checkout
+  fa = fetch --all
+  po = pull origin
+  mm = merge origin/master
