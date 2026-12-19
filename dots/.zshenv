@@ -7,6 +7,12 @@ export XDG_STATE_HOME="$HOME/.local/state"
 # Zsh
 # export ZDOTDIR="$XDG_CONFIG_HOME/zsh"
 
+# Homebrew
+export HOMEBREW_DEVELOPER=1
+export HOMEBREW_NO_ENV_HINTS=1
+export HOMEBREW_NO_ANALYTICS=1
+export HOMEBREW_ANALYTICS_DEBUG=1
+
 # fff [https://github.com/dylanaraps/fff]
 export FFF_HIDDEN=1
 export FFF_LS_COLORS=1
@@ -22,14 +28,5 @@ PATH="$PATH:$ANDROID_HOME/build-tools/current"
 PATH="$PATH:$ANDROID_HOME/emulator"
 PATH="$PATH:$ANDROID_HOME/platform-tools"
 
-# Homebrew
-export HOMEBREW_DEVELOPER=1
-export HOMEBREW_NO_ENV_HINTS=1
-export HOMEBREW_NO_ANALYTICS=1
-export HOMEBREW_ANALYTICS_DEBUG=1
-
-# Ollama
-export OLLAMA_MODELS="$HOME/.ollama/models"
-
-# Antigravity
-export PATH="$HOME/.antigravity/antigravity/bin:$PATH"
+# Xbox
+export XBOX_TELEMETRY_OPTOUT=1
