@@ -210,7 +210,7 @@ command = "colima version 2>/dev/null | awk 'NR==1{v=$3} /^runtime:/{r=$2} /^arc
 detect_files = ["Containerfile", "Dockerfile", "docker-compose.yml", "compose.yaml"]
 style = "bold blue"
 format = '[ $symbol$output ]($style)'
-ignore_timeout: true
+ignore_timeout = true
 
 [custom.apple_container]
 symbol = "apple container "
@@ -221,4 +221,4 @@ command = "echo \"v$(container --version 2>/dev/null | awk '{print $4}')\""
 detect_files = ["Containerfile", "Dockerfile", "docker-compose.yml", "compose.yaml"]
 style = "bold white"
 format = '[ $symbol$output ]($style)'
-ignore_timeout: true
+ignore_timeout = true
